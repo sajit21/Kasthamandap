@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Hide desktop nav below 686px */
+@media screen and (max-width: 686px) {
+  .header-custom {
+    display: none;
+  }
+}
+
+/* Hide logo above 686px */
+@media screen and (min-width: 687px) {
+  .Icon-custom {
+    display: none;
+  }
+}
+
+/* Small-screen padding for logo */
+@media screen and (max-width: 639px) {
+  .Icon-custom {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+}
