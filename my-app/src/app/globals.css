@@ -23,3 +23,24 @@
     padding-bottom: 0.5rem;
   }
 }
+
+
+@media screen and (max-width: 639px) {
+  .service-custom{
+    margin-top: 15rem;
+   
+  }
+}
+
+
+@media screen and (max-width: 767px) {
+  .custom-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+
+
+
